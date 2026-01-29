@@ -1,0 +1,94 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fafafa;
+    color: #333;
+    text-align: center;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    margin: 0 12px;
+    text-decoration: none;
+    color: #333;
+}
+
+/* Hero */
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px;
+    gap: 50px;
+}
+
+.hero img {
+    width: 200px;
+    border-radius: 50%;
+}
+
+.hero h1 span {
+    color: #c28a2c;
+}
+
+/* Sections */
+section {
+    padding: 50px 20px;
+}
+
+h2 {
+    margin-bottom: 15px;
+}
+
+/* Skills */
+.skills span {
+    display: inline-block;
+    background: #d9b36a;
+    padding: 10px 20px;
+    margin: 8px;
+    border-radius: 20px;
+}
+
+/* Resume Button */
+.btn {
+    background: #c28a2c;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 20px;
+}
+
+/* Projects */
+.projects {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #ffffff;
+    box-shadow: 04px 10px; rgba(0, 0, 0, 0.08);
+    padding: 20px;
+    width: 250px;
+    border-radius: 12px;
+}
+
+/* Footer */
+footer {
+    background: #2f3b4c;
+    color: white;
+    padding: 15px;
+}
